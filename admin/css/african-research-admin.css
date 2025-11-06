@@ -1,0 +1,240 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+
+.inline-font-size-input,
+.inline-font-size {
+    vertical-align: middle;
+}
+
+.inline-font-size {
+    margin-left: 10px;
+}
+
+.ar-list-group-content-wp h2 {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 20px;
+    background: #1d2327;
+    color: #ffffff;
+    margin: -3rem -1.5rem 2.5rem -1.5rem;
+}
+
+.ar-list-group-content-wp table {
+    table-layout: fixed;
+}
+
+.ar-list-group-content-wp table tbody tr {
+    margin-bottom: 20px;
+    display: block;
+}
+
+.ar-list-group-content-wp table tbody tr th {
+    width: 160px;
+}
+
+.ar-list-group-content-wp label {
+    font-weight: 700;
+}
+
+/** Shortcode field CSS */
+.ar_shortcode_copy {
+    padding: 10px 15px;
+    background: #efefef;
+    font-size: 15px;
+    margin-bottom: 5px;
+    display: inline-block;
+    color: #000000;
+    position: relative;
+    cursor: pointer;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.ar_shortcode_copy:before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translate(-50%, 0) rotate(45deg);
+    height: 10px;
+    width: 10px;
+    background: rgba(33, 37, 41);
+    transition: all 0.18s ease-out 0.18s;
+    opacity: 0;
+}
+
+.ar_shortcode_copy:hover:before {
+    opacity: 1;
+    top: 35px;
+}
+
+.ar_shortcode_copy:after {
+    transition: all 0.18s ease-out 0.18s;
+    font-family: sans-serif !important;
+    font-weight: normal !important;
+    font-style: normal !important;
+    text-shadow: none !important;
+    font-size: 0.8rem !important;
+    background: rgba(33, 37, 41);
+    border-radius: 4px;
+    color: #fff;
+    content: attr(data-balloon);
+    padding: 0.5em 1em;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    opacity: 0;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.ar_shortcode_copy:hover:after {
+    opacity: 1;
+    top: 39px;
+}
+
+.ar-shortcode-row td .ar-shortcodes-wrap {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/** Metrics field CSS */
+.ar-metrics-list {
+    display: inline-flex;
+    flex-direction: column;
+    width: 350px;
+    max-width: 100%;
+}
+
+.ar-metrics-section {
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+.ar-metrics-section:not(:first-child) {
+    border-top: 0;
+}
+
+.ar-metrics-section .ar-box {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    position: relative;
+    padding: 10px 10px 10px 50px;
+    background: #ffffff;
+    cursor: move;
+}
+
+.ar-metrics-section .ar-box:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 100%;
+    background: #f5f5f5;
+}
+
+.ar-metrics-section .ar-box input[type="checkbox"] {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translate(0, -50%);
+    margin: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 0;
+    padding-right: revert-layer;
+}
+
+.ar-metrics-section .ar-box input[type="checkbox"]:checked {
+    border-color: #3a6bfb;
+}
+
+.ar-metrics-section .ar-box input[type="checkbox"]:checked::before {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    content: '\2713';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    background-color: #2271b1;
+}
+
+.ar-list-group-btn p.submit {
+    margin: 10px 0 0 0;
+    padding: 0;
+}
+
+.ar-disabled .ar-box {
+    cursor: default;
+    background: #ededed;
+}
+
+.ar-disabled .ar-box:before {
+    background: #ededed;
+    border-right: 1px solid #ccc;
+}
+
+/** Checkbox Design */
+.ar-switch {
+    position: relative;
+    display: inline-block;
+    width: 54px;
+    height: 22px;
+}
+
+label.ar-switch {
+    cursor: pointer;
+}
+
+input.ar-checkbox:checked + .ar-slider:before {
+    transform: translateX(36px);
+}
+
+input:checked + .ar-slider {
+    background-color: #2a865b;
+}
+
+.ar-slider.ar-round {
+    border-radius: 20px;
+    box-shadow: 2px 2px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ar-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.ar-slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 0;
+    bottom: 0;
+    background-color: #ffffff;
+    border-radius: 50%;
+    transition: .4s;
+}
+
+input[type="checkbox"].ar-checkbox {
+    display: none;
+}
+
+/** Input range CSS */
+.african-research_page_ar-visual-settings input[type='range'] {
+    accent-color: #2271b1;
+}
